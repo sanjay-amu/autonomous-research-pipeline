@@ -1,0 +1,159 @@
+{
+  "timestamp_utc": "2026-04-26T04:18:09Z",
+  "host": {
+    "platform": "macOS-15.6.1-arm64-arm-64bit",
+    "python": "3.12.4",
+    "torch": "2.11.0"
+  },
+  "config": {
+    "dtype": "float16",
+    "shards": 4,
+    "memory_mib": [
+      64
+    ],
+    "sync_mib": [
+      64
+    ],
+    "memory_iterations": 1,
+    "sync_iterations": 5,
+    "touch_mib": 1
+  },
+  "memory_results": [
+    {
+      "benchmark": "memory",
+      "mode": "alias",
+      "tensor_mib": 64,
+      "dtype": "float16",
+      "shards": 4,
+      "iterations": 1,
+      "base_current_allocated_gib": 0.0625,
+      "base_driver_allocated_gib": 1.0081939697265625,
+      "base_rss_gib": 0.0937652587890625,
+      "peak_current_allocated_gib": 0.06250119209289551,
+      "peak_driver_allocated_gib": 1.0257720947265625,
+      "peak_rss_gib": 0.10260009765625,
+      "delta_current_allocated_gib": 1.1920928955078125e-06,
+      "delta_driver_allocated_gib": 0.017578125,
+      "delta_rss_gib": 0.0088348388671875,
+      "mean_iteration_ms": 160.67941600340419,
+      "p50_iteration_ms": 160.67941600340419,
+      "p95_iteration_ms": 160.67941600340419,
+      "max_iteration_ms": 160.67941600340419,
+      "checksum": 2097152.0,
+      "machine": {
+        "platform": "macOS-15.6.1-arm64-arm-64bit",
+        "python": "3.12.4",
+        "torch": "2.11.0",
+        "mps_recommended_max_gib": 10.666671752929688
+      }
+    },
+    {
+      "benchmark": "memory",
+      "mode": "copy",
+      "tensor_mib": 64,
+      "dtype": "float16",
+      "shards": 4,
+      "iterations": 1,
+      "base_current_allocated_gib": 0.0625,
+      "base_driver_allocated_gib": 1.0081939697265625,
+      "base_rss_gib": 0.2284698486328125,
+      "peak_current_allocated_gib": 0.1875002384185791,
+      "peak_driver_allocated_gib": 1.0179595947265625,
+      "peak_rss_gib": 0.2298126220703125,
+      "delta_current_allocated_gib": 0.1250002384185791,
+      "delta_driver_allocated_gib": 0.009765625,
+      "delta_rss_gib": 0.0013427734375,
+      "mean_iteration_ms": 20.597708993591368,
+      "p50_iteration_ms": 20.597708993591368,
+      "p95_iteration_ms": 20.597708993591368,
+      "max_iteration_ms": 20.597708993591368,
+      "checksum": 524288.0,
+      "machine": {
+        "platform": "macOS-15.6.1-arm64-arm-64bit",
+        "python": "3.12.4",
+        "torch": "2.11.0",
+        "mps_recommended_max_gib": 10.666671752929688
+      }
+    }
+  ],
+  "memory_summary": [
+    {
+      "tensor_mib": 64,
+      "alias_peak_current_gib": 0.06250119209289551,
+      "copy_peak_current_gib": 0.1875002384185791,
+      "alias_peak_driver_gib": 1.0257720947265625,
+      "copy_peak_driver_gib": 1.0179595947265625,
+      "current_tax_ratio_pct": 199.9946595256896,
+      "driver_tax_ratio_pct": -0.7616214206024544,
+      "copy_vs_alias_mean_latency_ratio": 0.1281913359279012
+    }
+  ],
+  "sync_results": [
+    {
+      "benchmark": "sync",
+      "mode": "batched_sync",
+      "tensor_mib": 64,
+      "dtype": "float16",
+      "shards": 4,
+      "iterations": 5,
+      "base_current_allocated_gib": 0.0625,
+      "base_driver_allocated_gib": 1.0081939697265625,
+      "base_rss_gib": 0.22894287109375,
+      "peak_current_allocated_gib": 0.06250119209289551,
+      "peak_driver_allocated_gib": 1.0257720947265625,
+      "peak_rss_gib": 0.23138427734375,
+      "delta_current_allocated_gib": 1.1920928955078125e-06,
+      "delta_driver_allocated_gib": 0.017578125,
+      "delta_rss_gib": 0.00244140625,
+      "mean_iteration_ms": 11.313591801445,
+      "p50_iteration_ms": 9.224916007951833,
+      "p95_iteration_ms": 20.863917001406662,
+      "max_iteration_ms": 20.863917001406662,
+      "checksum": 10485760.0,
+      "machine": {
+        "platform": "macOS-15.6.1-arm64-arm-64bit",
+        "python": "3.12.4",
+        "torch": "2.11.0",
+        "mps_recommended_max_gib": 10.666671752929688
+      }
+    },
+    {
+      "benchmark": "sync",
+      "mode": "per_shard_sync",
+      "tensor_mib": 64,
+      "dtype": "float16",
+      "shards": 4,
+      "iterations": 5,
+      "base_current_allocated_gib": 0.0625,
+      "base_driver_allocated_gib": 1.0081939697265625,
+      "base_rss_gib": 0.2282257080078125,
+      "peak_current_allocated_gib": 0.06250119209289551,
+      "peak_driver_allocated_gib": 1.0257720947265625,
+      "peak_rss_gib": 0.23065185546875,
+      "delta_current_allocated_gib": 1.1920928955078125e-06,
+      "delta_driver_allocated_gib": 0.017578125,
+      "delta_rss_gib": 0.0024261474609375,
+      "mean_iteration_ms": 11.914966799668036,
+      "p50_iteration_ms": 10.95783400523942,
+      "p95_iteration_ms": 18.558625000878237,
+      "max_iteration_ms": 18.558625000878237,
+      "checksum": 10485760.0,
+      "machine": {
+        "platform": "macOS-15.6.1-arm64-arm-64bit",
+        "python": "3.12.4",
+        "torch": "2.11.0",
+        "mps_recommended_max_gib": 10.666671752929688
+      }
+    }
+  ],
+  "sync_summary": [
+    {
+      "tensor_mib": 64,
+      "batched_mean_ms": 11.313591801445,
+      "per_shard_mean_ms": 11.914966799668036,
+      "batched_p95_ms": 20.863917001406662,
+      "per_shard_p95_ms": 18.558625000878237,
+      "sync_tax_ratio_pct": 5.315509068890283
+    }
+  ]
+}
