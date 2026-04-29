@@ -13,9 +13,18 @@
 
 ## Benchmark artifact
 
-- Script: [uma_zero_benchmark.py](/Users/sanjaymishra/Projects/autonomous-research-pipeline/benchmarks/uma_zero_benchmark.py)
-- Raw results: [uma_zero_benchmark_m1_16gb_2026-04-25.json](/Users/sanjaymishra/Projects/autonomous-research-pipeline/results/uma_zero_benchmark_m1_16gb_2026-04-25.json)
-- Smoke run: [uma_zero_benchmark_smoke.json](/Users/sanjaymishra/Projects/autonomous-research-pipeline/results/uma_zero_benchmark_smoke.json)
+- Public immutable script URL:
+  [uma_zero_benchmark.py](https://github.com/sanjay-amu/autonomous-research-pipeline/blob/4878771de3be12b507f25c09a419e3a95523da3d/benchmarks/uma_zero_benchmark.py)
+- Public immutable raw results URL:
+  [uma_zero_benchmark_m1_16gb_2026-04-25.json](https://github.com/sanjay-amu/autonomous-research-pipeline/blob/4878771de3be12b507f25c09a419e3a95523da3d/results/uma_zero_benchmark_m1_16gb_2026-04-25.json)
+- Public immutable smoke-run URL:
+  [uma_zero_benchmark_smoke.json](https://github.com/sanjay-amu/autonomous-research-pipeline/blob/4878771de3be12b507f25c09a419e3a95523da3d/results/uma_zero_benchmark_smoke.json)
+- Local workspace script:
+  [uma_zero_benchmark.py](/Users/sanjaymishra/Projects/autonomous-research-pipeline/benchmarks/uma_zero_benchmark.py)
+- Local workspace raw results:
+  [uma_zero_benchmark_m1_16gb_2026-04-25.json](/Users/sanjaymishra/Projects/autonomous-research-pipeline/results/uma_zero_benchmark_m1_16gb_2026-04-25.json)
+- Local workspace smoke run:
+  [uma_zero_benchmark_smoke.json](/Users/sanjaymishra/Projects/autonomous-research-pipeline/results/uma_zero_benchmark_smoke.json)
 - Plot artifacts:
   [memory_duplication_alias_vs_copy.png](/Users/sanjaymishra/Projects/autonomous-research-pipeline/docs/memory_duplication_alias_vs_copy.png),
   [iteration_latency_alias_vs_copy.png](/Users/sanjaymishra/Projects/autonomous-research-pipeline/docs/iteration_latency_alias_vs_copy.png),

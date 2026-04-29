@@ -307,7 +307,7 @@ This paper argues that conventional sharding runtimes inherit assumptions from d
 
 ## Appendix A. April 2026 Apple M1 Pilot Measurements
 
-We executed the pilot microbenchmark described in Section 6 on an Apple M1 MacBook Pro with 16 GB unified memory, macOS 15.6.1, Python 3.12.4, and PyTorch 2.11.0 with MPS enabled. The benchmark artifact and raw results are available in the project workspace [8, 9].
+We executed the pilot microbenchmark described in Section 6 on an Apple M1 MacBook Pro with 16 GB unified memory, macOS 15.6.1, Python 3.12.4, and PyTorch 2.11.0 with MPS enabled. The benchmark artifact and raw results are publicly available at commit-pinned GitHub URLs [8, 9].
 
 For the memory-duplication test, the most stable metric was peak live MPS allocation as reported by `torch.mps.current_allocated_memory()`. Using `float16` tensors partitioned into four logical shards, the alias-based path remained effectively flat at the base allocation size, while the copy-based materialization path reached approximately three times the live allocation footprint. Specifically, a 256 MiB tensor reached 0.25 GiB in alias mode versus 0.75 GiB in copy mode; a 512 MiB tensor reached 0.50 GiB versus 1.50 GiB; and a 1024 MiB tensor reached 1.00 GiB versus 3.00 GiB. In the largest case, the copy-based path was also 23.6 times slower in mean iteration latency than the alias-based path.
 
@@ -329,6 +329,6 @@ For the synchronization proxy benchmark, we compared batched synchronization aga
 
 [7] PyTorch Documentation, "`torch.profiler`." https://docs.pytorch.org/docs/stable/profiler.html
 
-[8] Benchmark artifact: `/Users/sanjaymishra/Projects/autonomous-research-pipeline/benchmarks/uma_zero_benchmark.py`
+[8] Benchmark artifact: https://github.com/sanjay-amu/autonomous-research-pipeline/blob/4878771de3be12b507f25c09a419e3a95523da3d/benchmarks/uma_zero_benchmark.py
 
-[9] Pilot measurements: `/Users/sanjaymishra/Projects/autonomous-research-pipeline/results/uma_zero_benchmark_m1_16gb_2026-04-25.json`
+[9] Pilot measurements: https://github.com/sanjay-amu/autonomous-research-pipeline/blob/4878771de3be12b507f25c09a419e3a95523da3d/results/uma_zero_benchmark_m1_16gb_2026-04-25.json
